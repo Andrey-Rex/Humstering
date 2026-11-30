@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Humstering — Игры, отдых и пушистые друзья</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-inner">
+            <a href="#" class="logo">HUMSTERING</a>
+            
+            <div class="nav-group">
+                <nav>
+                    <ul>
+                        <li><a href="#hero">Главная</a></li>
+                        <li><a href="#services">Услуги</a></li>
+                        <li><a href="#contact">Запись</a></li>
+                        <li><a href="#footer">Контакты</a></li>
+                    </ul>
+                </nav>
+                <a href="https://t.me" target="_blank" rel="noopener noreferrer" class="btn-tg">Telegram</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero" class="hero">
+            <div class="container">
+                <div class="hero-box">
+                    <h1>Пространство отдыха и игр</h1>
+                    <p>Настольные игры напрокат, уютная лаунж-зона с чаем и самый милый пушистый талисман ждут вас каждый день.</p>
+                    <a href="#contact" class="btn-hero">Забронировать визит</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="features">
+            <div class="container">
+                <div class="cards-grid">
+                    
+                    <article class="card">
+                        <img src="images/джунгарик.png" alt="Фото хомяка" class="card-img shape-arch">
+                        <div class="card-text-box">
+                            <h3>Наш хомяк</h3>
+                            <p>Главный пушистый житель нашего пространства. За ним можно наблюдать, фотографировать и угощать разрешенными лакомствами.</p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="images/игры.png" alt="Аренда игр" class="card-img shape-circle">
+                        <div class="card-text-box">
+                            <h3>Аренда игр</h3>
+                            <p>Более 100 настольных игр и игровых приставок. Играйте у нас или берите любимые коробки домой на выходные.</p>
+                        </div>
+                    </article>
+
+                    <article class="card">
+                        <img src="images/диван.jpg" alt="Зона отдыха" class="card-img shape-rect">
+                        <div class="card-text-box">
+                            <h3>Зона отдыха</h3>
+                            <p>Мягкие пуфы, ароматный чай, быстрый Wi-Fi и спокойная атмосфера для работы, чтения или встреч с друзьями.</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact-section">
+            <div class="container">
+                <div class="form-wrapper">
+                    <h2>Форма обратной связи</h2>
+                    <p class="subtitle">Оставьте заявку, и мы сразу получим уведомление в Telegram</p>
+                    
+                    <form id="tgForm">
+                        <div class="form-group">
+                            <label for="name">Ваше имя</label>
+                            <input type="text" id="name" placeholder="Например: Матвей" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="contactInfo">Телефон или ник в Telegram</label>
+                            <input type="text" id="contactInfo" placeholder="@username или +375 (29) 000-00-00" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="topic">Выберите услугу</label>
+                            <select id="topic">
+                                <option value="Аренда игр">Аренда игр</option>
+                                <option value="Бронь зоны отдыха">Бронь зоны отдыха</option>
+                                <option value="Знакомство с хомяком">Знакомство с хомяком</option>
+                                <option value="Другой вопрос">Другой вопрос</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="message">Комментарий или желаемое время</label>
+                            <textarea id="message" rows="3" placeholder="Например: Суббота, 18:00"></textarea>
+                        </div>
+
+                        <button type="submit" id="submitBtn" class="btn-submit">Отправить заявку</button>
+                        <div id="statusMessage" class="status-message"></div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-title">HUMSTERING</div>
+            
+            <div class="footer-blocks">
+                <div class="footer-box">
+                    <h4>Адрес</h4>
+                    <p>г. Минск, ул. Примерная, д. 15, вход со двора</p>
+                </div>
+                <div class="footer-box">
+                    <h4>Режим работы</h4>
+                    <p>Ежедневно с 11:00 до 23:00 без выходных</p>
+                </div>
+                <div class="footer-box">
+                    <h4>Связь с нами</h4>
+                    <p>Telegram: @humstering_bot<br>Тел: +375 (29) 000-00-00</p>
+                </div>
+            </div>
+
+            <div class="copyright">
+                © 2026 Humstering. Все права защищены.
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
